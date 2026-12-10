@@ -843,6 +843,39 @@ html:not(.js) .barra-fill,
   line-height: 1;
 }
 
+.caso {
+  display: flex;
+  flex-direction: column;
+  gap: .5rem;
+}
+
+.caso .badge-si {
+  margin-top: 0;
+}
+
+.caso h3 {
+  margin: .25rem 0 0;
+}
+
+.caso p {
+  margin: 0;
+  font-size: .92rem;
+  line-height: 1.5;
+}
+
+.caso b {
+  color: #fff;
+}
+
+.caso-idea {
+  padding-top: .5rem;
+  border-top: 1px solid var(--borde);
+}
+
+.caso-idea b {
+  color: var(--rojo);
+}
+
 .marquee {
   overflow: hidden;
   padding-block: 1.1rem;

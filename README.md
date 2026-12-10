@@ -8,7 +8,7 @@ Web estática de cuatro páginas, hecha a partir del dossier de la Fase I de Dig
 ├── index.html       Inicio: el sobre rojo se abre al hacer scroll, cifras, accesos y dato curioso
 ├── empresa.html     Ficha: identidad e historia, organización y presencia geográfica
 ├── evolucion.html   Antes y después fijado en pantalla y línea temporal horizontal de 7 hitos
-├── recursos.html    Vídeo oficial, galería, registro de fuentes y conclusión
+├── recursos.html    Vídeo oficial, galería, registro de fuentes, mi aportación y conclusión
 ├── css/
 │   ├── style.css        Estilos comunes del sitio
 │   ├── escenas.css      Escenas de scroll de Inicio y Evolución
